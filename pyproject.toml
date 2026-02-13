@@ -1,5 +1,5 @@
 [project]
-name = "mcp-ag2-example"
+name = "iflow-mcp_jtanningbed-mcp-ag2-example"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -8,6 +8,9 @@ dependencies = [
     "mcp>=1.1.0",
     "ag2>=0.4.1",
 ]
+
+[project.scripts]
+mcp_local_file_server = "server.local_file_server:main"
 
 [build-system]
 requires = ["hatchling"]

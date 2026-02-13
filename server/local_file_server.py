@@ -275,10 +275,15 @@ async def run():
         raise
 
 
-if __name__ == "__main__":
+def main():
+    """Synchronous entry point for the MCP server."""
     import asyncio
-    try: 
+    try:
         asyncio.run(run())
     except Exception as e:
         logger.critical(f"Fatal server error: {e}")
         raise
+
+
+if __name__ == "__main__":
+    main()
